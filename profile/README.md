@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MobileDevOps/.github/main/profile/assets/banner.png" width="100%"
+       alt="MobileDevOps: Docker images, GitHub Actions and working examples to build, test and deploy your mobile apps">
+</p>
+
 # MobileDevOps.net
 
 Provides a set of tips, tools & GitHub Actions to help you build, test, and deploy your mobile apps.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1280" viewBox="0 0 2560 1280" font-family="'DejaVu Sans', Verdana, sans-serif">
+  <!-- Canvas 2560x1280. All content stays inside x 130-2490, y 200-1090. Colors match the other MobileDevOps projects. -->
+  <rect width="2560" height="1280" fill="#E3F4FC"/>
+  <rect width="30" height="1280" fill="#007DB5"/>
+
+  <g font-size="112" font-weight="700">
+    <text x="160" y="406" fill="#06304A">Mobile</text>
+    <text x="160" y="540" fill="#007DB5">DevOps</text>
+  </g>
+  <g font-size="48">
+    <text x="160" y="690" fill="#06304A">Docker images, GitHub Actions and</text>
+    <text x="160" y="752" fill="#06304A">working examples for your mobile apps.</text>
+    <text x="160" y="836" fill="#4A6B80">Build, test and deploy</text>
+  </g>
+  <text x="160" y="971" font-size="36" fill="#4A6B80">github.com/MobileDevOps</text>
+
+  <!-- DevOps loop around a phone: build, test, deploy -->
+  <g transform="translate(1412 240) scale(0.92)">
+    <path d="M540 440C420 250 320 190 230 190a250 250 0 0 0 0 500C320 690 420 630 540 440S760 190 850 190a250 250 0 0 1 0 500C760 690 660 630 540 440Z" fill="none" stroke="#06304A" stroke-width="64" stroke-linejoin="round"/>
+    <path d="M540 440C420 250 320 190 230 190a250 250 0 0 0 0 500C320 690 420 630 540 440S760 190 850 190a250 250 0 0 1 0 500C760 690 660 630 540 440Z" fill="none" stroke="#009BDB" stroke-width="32" stroke-linejoin="round"/>
+
+    <!-- phone -->
+    <rect x="365" y="60" width="350" height="760" rx="56" fill="#06304A"/>
+    <rect x="391" y="86" width="298" height="708" rx="34" fill="#FFFFFF"/>
+    <circle cx="540" cy="122" r="12" fill="#06304A"/>
+    <rect x="391" y="160" width="298" height="80" fill="#009BDB"/>
+    <rect x="421" y="189" width="130" height="22" rx="11" fill="#FFFFFF"/>
+    <circle cx="540" cy="430" r="100" fill="#7AC35A"/>
+    <path d="M494 433l33 33 60-67" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#C5DCE8"><rect x="440" y="590" width="200" height="22" rx="11"/><rect x="475" y="636" width="130" height="22" rx="11"/></g>
+    <rect x="485" y="762" width="110" height="10" rx="5" fill="#06304A"/>
+
+    <!-- build: code -->
+    <circle cx="180" cy="440" r="112" fill="#FFC83D"/>
+    <path d="M142 398l-42 42 42 42M218 398l42 42-42 42M196 384l-32 112" fill="none" stroke="#06304A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- deploy: upload -->
+    <circle cx="900" cy="440" r="112" fill="#FF7A59"/>
+    <path d="M900 478V382M858 422l42-42 42 42M846 500H954" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
